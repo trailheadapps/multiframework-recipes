@@ -48,7 +48,7 @@
     "@prettier/plugin-xml": "^3.4.2",
     "@salesforce/sfdx-lwc-jest": "^7.9.0",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.0",
+    "lint-staged": "^17.6.3",
     "prettier": "^3.10.1",
     "prettier-plugin-apex": "^2.4.0"
   },
