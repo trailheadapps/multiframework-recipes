@@ -55,7 +55,7 @@
     "graphql": "^16.11.0",
     "jsdom": "^28.0.0",
     "postcss": "^8.5.0",
-    "serve": "^14.2.5",
+    "serve": "^14.2.8",
     "shiki": "^4.0.2",
     "tailwindcss": "^4.0.0",
     "typescript": "~5.9.2",
